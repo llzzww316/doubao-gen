@@ -1,9 +1,0 @@
-2026/06/07-11:55:03.220 3d1c Reusing MANIFEST C:\1\projects\doubao-gen\.browser-data\doubao\Default\IndexedDB\https_www.doubao.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/06/07-11:55:03.221 3d1c Recovering log #7
-2026/06/07-11:55:03.222 3d1c Reusing old log C:\1\projects\doubao-gen\.browser-data\doubao\Default\IndexedDB\https_www.doubao.com_0.indexeddb.leveldb/000007.log 
-2026/06/07-11:55:05.654 327c Compacting 1@1 + 1@2 files
-2026/06/07-11:55:05.661 327c Generated table #10@1: 49 keys, 43439 bytes
-2026/06/07-11:55:05.661 327c Compacted 1@1 + 1@2 files => 43439 bytes
-2026/06/07-11:55:05.668 327c compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/06/07-11:55:05.668 327c Delete type=2 #5
-2026/06/07-11:55:05.668 327c Delete type=2 #8
